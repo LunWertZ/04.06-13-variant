@@ -5,22 +5,22 @@ const HowItWorks = () => {
     {
       icon: <ShoppingBasket className="text-green-500" size={32} />,
       title: "Выбираете товары",
-      description: "Добавьте свежие овощи и фрукты в вашу корзину прямо на сайте."
+      description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's."
     },
     {
       icon: <CreditCard className="text-green-500" size={32} />,
       title: "Оформляете заказ",
-      description: "Укажите адрес доставки и выберите удобный способ оплаты."
+      description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's"
     },
     {
       icon: <Truck className="text-green-500" size={32} />,
       title: "Быстрая доставка",
-      description: "Наш курьер привезет заказ в течение часа в любую точку города."
+      description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's."
     },
     {
       icon: <Utensils className="text-green-500" size={32} />,
       title: "Наслаждаетесь",
-      description: "Готовьте вкусные блюда из самых свежих продуктов."
+      description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's."
     }
   ];
 

@@ -4,9 +4,6 @@ const AboutUs = () => {
       <div className="flex flex-col lg:flex-row items-center gap-16">
         <div className="lg:w-1/2">
           <img 
-            src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&h=600&fit=crop" 
-            alt="Наш магазин" 
-            className="rounded-3xl shadow-2xl object-cover"
           />
         </div>
         

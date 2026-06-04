@@ -10,7 +10,7 @@ const Footer = () => {
               Еда в <span className="text-green-600">дом</span>.
             </div>
             <p className="text-gray-500 text-sm leading-relaxed">
-              Ваш надежный партнер в мире свежих и качественных продуктов прямо из фермерских хозяйств.
+              
             </p>
             <div className="flex gap-4">
               <a href="#" title="Наш сайт" className="w-10 h-10 bg-white border border-gray-200 rounded-full flex items-center justify-center text-gray-400 hover:text-green-500 hover:border-green-500 transition-all">
@@ -40,10 +40,10 @@ const Footer = () => {
             <h4 className="text-lg font-bold mb-6">Компания</h4>
             <ul className="space-y-4 text-sm text-gray-500">
               <li><a href="#" className="hover:text-green-600 transition-colors">О нас</a></li>
-              <li><a href="#" className="hover:text-green-600 transition-colors">Доставка и оплата</a></li>
+              <li><a href="#" className="hover:text-green-600 transition-colors">Доставка</a></li>
               <li><a href="#" className="hover:text-green-600 transition-colors">Вакансии</a></li>
               <li><a href="#" className="hover:text-green-600 transition-colors">Партнерам</a></li>
-              <li><a href="#" className="hover:text-green-600 transition-colors">Политика конфиденциальности</a></li>
+              <li><a href="#" className="hover:text-green-600 transition-colors">Политика</a></li>
             </ul>
           </div>
 
@@ -52,15 +52,15 @@ const Footer = () => {
             <ul className="space-y-4 text-sm text-gray-500">
               <li className="flex items-center gap-3">
                 <Phone size={16} className="text-green-500" />
-                <span>+7 (999) 123-45-67</span>
+                <span>+7 (999) 999-99-99</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={16} className="text-green-500" />
-                <span>info@edavdom.ru</span>
+                <span>gg.ru</span>
               </li>
               <li className="flex items-center gap-3">
                 <MapPin size={16} className="text-green-500" />
-                <span>г. Москва, ул. Свежая, 15</span>
+                <span>г. Челябинск</span>
               </li>
             </ul>
           </div>
@@ -69,8 +69,6 @@ const Footer = () => {
         <div className="pt-10 border-t border-gray-200 flex flex-col md:row justify-between items-center text-gray-400 text-xs">
           <p>© 2026 Еда в дом. Все права защищены.</p>
           <div className="flex gap-8 mt-4 md:mt-0">
-            <a href="#" className="hover:text-gray-600">Условия пользования</a>
-            <a href="#" className="hover:text-gray-600">Cookies</a>
           </div>
         </div>
       </div>
